@@ -1,4 +1,4 @@
-# 📜 Certificates Portfolio — Imammul Arif
+# 📜 Certificates Portfolio - Imammul Arif
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/imammularif/My-Certificates/main/certificates-banner.png" alt="Certificates Portfolio - Data AI Cloud Software Engineering" width="100%">
