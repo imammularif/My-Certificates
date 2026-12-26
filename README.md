@@ -1,7 +1,7 @@
 # 📜 Certificates Portfolio — Imammul Arif
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/imammularif/My-Certificates/main/img/certificates-banner.png" alt="Certificates Portfolio - Data AI Cloud Software Engineering" width="100%">
+  <img src="https://raw.githubusercontent.com/imammularif/My-Certificates/main/certificates-banner.png" alt="Certificates Portfolio - Data AI Cloud Software Engineering" width="100%">
 </p>
 
 <p align="center">
